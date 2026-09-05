@@ -1,0 +1,1 @@
+i need to update the pics cuz alot has changed im new to this and i dont think my config is anything special it looks cool to me but will probably change alot over time with how impulsively i change things and get new ideas
